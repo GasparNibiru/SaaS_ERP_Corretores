@@ -1,0 +1,5 @@
+LUNGO CORRETORA — VERSÃO CORRIGIDA
+
+Abra ABRIR_PROJETO.bat ou index.html.
+Todos os botões e abas foram reconstruídos a partir da versão estável.
+A barra lateral foi compactada e não possui rolagem.
